@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Applications · JobPortal Admin</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="admin-dashboard.html" class="nav-brand"><span class="dot"></span> Applications</a>
+    <nav class="nav-links">
+      <a class="btn btn-danger btn-sm" href="php/admin-logout.php">Logout</a>
+    </nav>
+  </header>
+
+  <main class="shell-wide admin-layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="admin-dashboard.html">Overview</a>
+        <a href="manage-companies.html">Companies</a>
+        <a href="manage-jobs.html">Jobs</a>
+        <a class="active" href="manage-applications.html">Applications</a>
+      </nav>
+    </aside>
+
+    <div class="panel">
+      <h1 style="margin-top: 0">Pipeline</h1>
+      <p class="mini-desc">
+        Download leverages `php/download-resume.php` with admin-session guard &
+        sanitized filesystem roots.
+      </p>
+
+      <div class="table-wrap mt-2">
+        <table class="data" id="tbl-apps">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th>Company</th>
+              <th>Role</th>
+              <th>Resume file</th>
+              <th>Download</th>
+              <th>Remove</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/manage-applications.js"></script>
+</body>
+
+</html>

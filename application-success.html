@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Success · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <span id="nav-auth-slot">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Register</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="shell" style="max-width: 720px">
+    <div class="panel" style="text-align: center; padding: 2.2rem 1.6rem">
+      <div class="success-mark" aria-hidden="true">✓</div>
+      <h1 style="margin: 0.65rem 0 0.25rem">Application Submitted Successfully</h1>
+      <p class="text-muted" style="margin-top: 0.2rem">
+        Your resume and application details were uploaded and saved in the database.
+      </p>
+      <div class="form-actions" style="justify-content: center; margin-top: 1.25rem">
+        <a class="btn btn-primary" href="index.html">Return To Home Page</a>
+        <a class="btn btn-ghost" href="jobs.html">Browse more jobs</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/nav-auth.js"></script>
+</body>
+
+</html>

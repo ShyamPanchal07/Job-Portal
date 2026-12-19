@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html" class="active">Contact Us</a>
+      <span id="nav-auth-slot">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Register</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="shell-wide">
+    <section class="hero" style="padding-bottom: 1rem">
+      <h1 style="margin-bottom: 0.25rem">Contact Us</h1>
+      <p class="text-muted">Have a question or want to partner with us? Send a message below.</p>
+    </section>
+
+    <div class="hero-grid" style="grid-template-columns: 1.1fr 0.9fr">
+      <section class="panel">
+        <h2 style="margin-top: 0">Send a message</h2>
+        <div id="contact-msg" class="alert" style="display: none"></div>
+        <form id="contact-form">
+          <div class="form-grid-two">
+            <div class="field">
+              <label>Name</label>
+              <input name="name" required maxlength="120" />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input name="email" type="email" required maxlength="160" />
+            </div>
+          </div>
+          <div class="field">
+            <label>Subject</label>
+            <input name="subject" required maxlength="160" />
+          </div>
+          <div class="field">
+            <label>Message</label>
+            <textarea name="message" rows="5" required maxlength="2000"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+      </section>
+
+      <aside class="panel">
+        <h2 style="margin-top: 0">Office</h2>
+        <p class="mini-desc" style="margin-top: 0.25rem">
+          JobPortal Placement Support Center<br />
+          Pune, Maharashtra, India
+        </p>
+        <p class="mini-desc">
+          <strong>Phone:</strong> +91 9770958193<br />
+          <strong>Email:</strong>foryou@JobPortal.ac.in
+        </p>
+        <!-- <div class="panel mt-1" style="padding: 0.9rem">
+          <strong>Map</strong>
+          <div class="mini-desc">Embed your Google Map iframe here if needed.</div>
+          <div class="loading-skel" style="height: 140px; margin-top: 0.75rem"></div>
+        </div> -->
+        <div class="meta-tags mt-1">
+          <span class="badge">LinkedIn</span>
+          <span class="badge">Instagram</span>
+          <span class="badge">X</span>
+          <span class="badge">YouTube</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/nav-auth.js"></script>
+  <script src="js/contact-page.js"></script>
+</body>
+
+</html>

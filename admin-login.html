@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal Ops</a>
+    <nav class="nav-links">
+      <a href="index.html" class="text-muted">Candidate site</a>
+    </nav>
+  </header>
+
+  <main class="shell" style="max-width: 460px">
+    <div class="panel">
+      <h1 style="margin-top: 0">Maintainer portal</h1>
+      <p class="mini-desc">
+        Default  admin:&nbsp;<code>admin</code> / password
+        <code>admin123</code> once SQL import completes.
+      </p>
+      <div id="admin-msg" class="alert err" style="display: none"></div>
+
+      <!-- php/admin-login.php -->
+      <form id="admin-login-form" style="margin-top: 1rem">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" required autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required autocomplete="current-password" />
+        </div>
+        <button class="btn btn-primary" type="submit">Authenticate</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Modal for unauthorized attempts -->
+  <div class="modal" id="not-admin-modal" aria-hidden="true">
+    <div class="modal-card">
+      <h2 style="margin-top: 0">YOU ARE NOT AN ADMIN</h2>
+      <p class="mini-desc">Redirecting to home page…</p>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin-login-page.js"></script>
+</body>
+
+</html>

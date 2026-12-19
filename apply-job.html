@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <span id="nav-auth-slot">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Register</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="shell" style="max-width: 640px">
+    <h1>Submit application</h1>
+    <p class="text-muted">
+      Applicants without an account still flow through — resumes upload to `/uploads` and persist in MySQL.
+    </p>
+
+    <div id="apply-msg" class="alert" style="display: none"></div>
+
+    <!-- php/apply-submit.php -->
+    <form id="apply-form" class="panel mt-2" enctype="multipart/form-data">
+      <input type="hidden" name="job_id" id="job_id_hidden" value="" />
+
+      <div class="form-grid-two">
+        <div class="field">
+          <label for="full_name">Name</label>
+          <input id="full_name" name="full_name" required maxlength="120" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" required maxlength="40" />
+      </div>
+
+      <div class="field">
+        <label for="department">Department</label>
+        <select id="department" name="department" required data-branch-select
+          data-branch-placeholder="Select branch...">
+          <li>Computer Engineering </li>
+          <li>Civil Engineering</li>
+          <li>Mechanical Engineering</li>
+          <li>Electrical Engineering</li>
+          <li>Chemical Engineering</li>
+          <li>EC Engineering</li>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="skills">Skills</label>
+        <textarea id="skills" name="skills" rows="3" required></textarea>
+      </div>
+
+      <div class="field">
+        <label for="resume">Resume (PDF / DOCX)</label>
+        <input id="resume" name="resume" type="file"
+          accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          required />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Submit application</button>
+        <a class="btn btn-ghost" href="jobs.html">Cancel</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/nav-auth.js"></script>
+  <script src="js/branches.js"></script>
+  <script src="js/apply-job.js"></script>
+</body>
+
+</html>

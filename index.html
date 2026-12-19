@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JobPortal — Talent meets opportunity</title>
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="home-page">
+  <header class="nav">
+    <a href="index.html" class="nav-brand"> 
+      <span class="dot"></span> JobPortal
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links nav-menu" data-nav-menu>
+      <a href="index.html" class="active">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <span class="nav-auth" id="nav-auth-slot">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Register</a>
+      </span>
+    </nav>
+  </header>
+  <main class="shell-wide">
+    <section class="hero-grid hero">
+      <div class="hero-content" style="animation: fadeInUp 0.8s ease;">
+        <h1 style="color: #66a5ac;">Welcome to JobPortal,</h1>
+        <h1>Find Your Dream Job With Top Companies</h1>
+        <p class="lead">
+          Connect with top employers, explore thousands of opportunities, and take the next step in your professional
+          journey.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem">
+          <a class="btn btn-primary" href="jobs.html"
+            style="transform: translateY(0); transition: transform 0.3s;">Search Jobs</a>
+          <a class="btn btn-primary" href="jobs.html"
+            style="background: linear-gradient(120deg, var(--brand-2), #9d3737, var(--brand)); background-size: 200% auto;">Explore
+            Companies</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/nav-auth.js"></script>
+</body>
+
+</html>

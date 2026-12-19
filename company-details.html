@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <span id="nav-auth-slot">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Register</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="shell-wide">
+    <!-- Injected markup from company-detail.js pulling php/get-company-detail.php -->
+    <div id="company-detail-root"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/nav-auth.js"></script>
+  <script src="js/company-detail.js"></script>
+</body>
+
+</html>

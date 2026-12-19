@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Jobs · JobPortal Admin</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="admin-dashboard.html" class="nav-brand"><span class="dot"></span> Admin · Jobs</a>
+    <nav class="nav-links">
+      <a class="btn btn-danger btn-sm" href="php/admin-logout.php">Logout</a>
+    </nav>
+  </header>
+
+  <main class="shell-wide admin-layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="admin-dashboard.html">Overview</a>
+        <a href="manage-companies.html">Companies</a>
+        <a class="active" href="manage-jobs.html">Jobs</a>
+        <a href="manage-applications.html">Applications</a>
+      </nav>
+    </aside>
+
+    <div>
+      <section class="panel mb-2">
+        <h2 style="margin-top: 0">Posting editor</h2>
+        <!-- php/job-save.php -->
+        <form id="job-form">
+          <input type="hidden" id="job_id_hidden" name="job_id" value="" />
+          <div class="field">
+            <label>Company</label>
+            <select id="company_id_select" name="company_id" required></select>
+          </div>
+          <div class="form-grid-two">
+            <div class="field">
+              <label>Job role</label>
+              <input id="job_role" name="job_role" required maxlength="200" />
+            </div>
+            <div class="field">
+              <label>Salary</label>
+              <input id="salary" name="salary" required maxlength="120" />
+            </div>
+          </div>
+          <div class="field">
+            <label>Job Type</label>
+            <select id="job_type" name="job_type" required>
+              <option value="Full Time">Full Time Jobs</option>
+              <option value="Part Time">Part Time Jobs</option>
+              <option value="Internship">Internship</option>
+              <option value="Freelance">Freelance</option>
+              <option value="Temporary">Temporary</option>
+              <option value="Training">Training</option>
+              <option value="Remote">Remote Jobs</option>
+              <option value="Fresher">Fresher Jobs</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Department</label>
+            <select id="department" name="department" required data-branch-select
+              data-branch-placeholder="Select branch..."></select>
+          </div>
+          <div class="field">
+            <label>Short teaser</label>
+            <textarea id="short_description_job" name="short_description" rows="3" maxlength="500" required></textarea>
+          </div>
+          <div class="field">
+            <label>Full description</label>
+            <textarea id="full_description_job" name="full_description" rows="5"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save posting</button>
+            <button type="button" class="btn btn-ghost" id="btn-reset-job">Clear editor</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin-top: 0">All openings</h2>
+        <div class="table-wrap">
+          <table class="data" id="tbl-jobs">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Dept.</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/branches.js"></script>
+  <script src="js/manage-jobs.js"></script>
+</body>
+
+</html>

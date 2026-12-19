@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Dashboard · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> JobPortal</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="jobs.html">Companies</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="php/logout.php" class="btn btn-primary btn-sm">Logout</a>
+    </nav>
+  </header>
+
+  <main class="shell-wide">
+    <h1 style="margin-bottom: 0.25rem">Hi <span id="welcome-name"></span></h1>
+    <!-- <p class="text-muted">Application history streamed from `/php/user-dashboard-data.php`.</p> -->
+
+    <div class="dashboard-cards mt-2">
+      <div class="stat-card panel">
+        <h3>&#128736;</h3>
+        <span>Personal summary</span>
+        <div id="profile-summary" class="mini-desc mt-1"></div>
+      </div>
+      <div class="stat-card panel">
+        <span>Shortcuts</span>
+        <div class="mt-1" style="display: flex; flex-direction: column; gap: 0.5rem">
+          <a class="btn btn-primary btn-sm" href="jobs.html">Browse jobs</a>
+          <a class="btn btn-ghost btn-sm" href="apply-job.html">Standalone apply form</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="panel mt-2">
+      <h2 style="margin-top: 0">Application timeline</h2>
+      <div id="apps-empty" class="empty" style="display: none">
+        Zero submissions yet — start from the Jobs page.
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="app-table">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Role</th>
+              <th>Location</th>
+              <th>Dept.</th>
+              <th>Applied</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/user-dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard · JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="admin-dashboard.html" class="nav-brand"><span class="dot"></span> Admin</a>
+    <nav class="nav-links">
+      <a class="btn btn-danger btn-sm" href="php/admin-logout.php">Logout admin</a>
+    </nav>
+  </header>
+
+  <main class="shell-wide admin-layout">
+    <aside class="sidebar">
+      <h3 style="margin-top: 0; font-size: 1rem">Console</h3>
+      <nav>
+        <a class="active" href="admin-dashboard.html">Overview</a>
+        <a href="manage-companies.html">Companies</a>
+        <a href="manage-jobs.html">Jobs</a>
+        <a href="manage-applications.html">Applications</a>
+        <hr style="border-color: rgba(255,255,255,.06)" />
+        <a href="index.html" class="text-muted">Public site</a>
+      </nav>
+    </aside>
+
+    <div>
+      <section class="dashboard-cards">
+        <article class="stat-card panel">
+          <h3 id="stat-users">–</h3>
+          <span>Total Users</span>
+        </article>
+        <article class="stat-card panel">
+          <h3 id="stat-companies">–</h3>
+          <span>Total Companies</span>
+        </article>
+        <article class="stat-card panel">
+          <h3 id="stat-apps">–</h3>
+          <span>Total Applications</span>
+        </article>
+        <article class="stat-card panel">
+          <h3>&#9889;</h3>
+          <span>Shortcuts</span>
+          <div class="mt-1" style="display: flex; flex-direction: column; gap: 0.45rem">
+            <a class="btn btn-ghost btn-sm" href="manage-companies.html">Edit companies</a>
+            <a class="btn btn-ghost btn-sm" href="manage-applications.html">Review resumes</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin-top: 0">Recent uploads</h2>
+        <p class="mini-desc mb-2">Trailing applications + resume filesystem paths logged in DB.</p>
+        <div class="table-wrap">
+          <table class="data" id="recent-table">
+            <thead>
+              <tr>
+                <th>Applicant</th>
+                <th>Applied company</th>
+                <th>Timestamp</th>
+                <th>Resume relative path</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel mt-2">
+        <h2 style="margin-top: 0">Registered users</h2>
+        <div class="table-wrap">
+          <table class="data" id="users-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Mobile</th>
+                <th>Dept.</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+
+</html>

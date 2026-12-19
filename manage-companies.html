@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Companies · JobPortal Admin</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="admin-dashboard.html" class="nav-brand"><span class="dot"></span> Admin · Companies</a>
+    <nav class="nav-links">
+      <a class="btn btn-danger btn-sm" href="php/admin-logout.php">Logout</a>
+    </nav>
+  </header>
+
+  <main class="shell-wide admin-layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="admin-dashboard.html">Overview</a>
+        <a class="active" href="manage-companies.html">Companies</a>
+        <a href="manage-jobs.html">Jobs</a>
+        <a href="manage-applications.html">Applications</a>
+      </nav>
+    </aside>
+
+    <div>
+      <section class="panel mb-2">
+        <h2 style="margin-top: 0">Create / Edit company</h2>
+        <p class="mini-desc mb-2">
+          `php/company-save.php` — optional uploads override logo/banner, gallery stays comma-separated static asset
+          paths unless you customize.
+        </p>
+
+        <form id="company-form" enctype="multipart/form-data">
+          <input type="hidden" name="company_id" id="company_id" value="" />
+
+          <div class="form-grid-two">
+            <div class="field">
+              <label>Name</label>
+              <input id="name" name="name" required />
+            </div>
+            <div class="field">
+              <label>Location</label>
+              <input id="location" name="location" />
+            </div>
+          </div>
+          <div class="field">
+            <label>Short description</label>
+            <input id="short_description" name="short_description" required maxlength="500" />
+          </div>
+          <div class="field">
+            <label>Full description</label>
+            <textarea id="full_description" name="full_description" rows="4"></textarea>
+          </div>
+          <div class="field">
+            <label>Work culture blurb</label>
+            <textarea id="work_culture" name="work_culture" rows="3"></textarea>
+          </div>
+          <div class="field">
+            <label>Salary packages summary</label>
+            <textarea id="salary_packages" name="salary_packages" rows="2"></textarea>
+          </div>
+          <div class="field">
+            <label>Gallery paths (comma separated)</label>
+            <textarea id="gallery_paths" name="gallery_paths" rows="2"></textarea>
+          </div>
+
+          <div class="form-grid-two">
+            <div class="field">
+              <label>Logo upload</label>
+              <input name="logo" type="file" accept="image/*" />
+            </div>
+            <div class="field">
+              <label>Banner upload</label>
+              <input name="banner" type="file" accept="image/*" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save company</button>
+            <button type="button" class="btn btn-ghost" id="btn-reset-co">Reset form</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin-top: 0">Employer directory</h2>
+        <div class="table-wrap">
+          <table class="data" id="tbl-companies">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Location</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/manage-companies.js"></script>
+</body>
+
+</html>
